@@ -1,0 +1,14 @@
+{
+  "command": [
+    "dotnet",
+    "bin/Debug/net8.0/App.dll"
+  ],
+  "expected": {
+    "seconds": [
+      0,
+      0.5,
+      1,
+      2
+    ]
+  }
+}
